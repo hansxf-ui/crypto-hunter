@@ -1,5 +1,17 @@
 [
   {
+    "id": "f1438b257ab361b3",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Promo Desember: Trading Futures Lite Pertama, Bonus NVDAX Rp150.000",
+    "ditemukan": "2026-11-29T17:32:26.369953+00:00",
+    "deadline": null,
+    "reward": "Rp150.000",
+    "cara_ikut": "Hi Teman Pintu! Belum pernah trading di Pintu Futures? Sepanjang Desember 2026, trading pertama kamu di Pintu Futures Lite bisa dapat...",
+    "url": "https://blog.pintu.co.id/id/posts/trading-futures-lite-bonus-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "217712f0b4026300",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp150.000",
     "cara_ikut": "Promo periode 1 - 30 September 2026 Lakukan transaksi Futures pertamamu di Pintu Futures Lite, dan dapatkan bonus Rp150.000 dalam bentuk...",
     "url": "https://blog.pintu.co.id/id/posts/trading-pintu-futures-lite-bonus-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "7bb08b7c2a422b98",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Ikuti Giveaway ‘Find the Tokens’ di X, Menangkan USDT Senilai Rp5 Juta!",
-    "ditemukan": "2026-11-17T09:32:20.172299+00:00",
-    "deadline": null,
-    "reward": "Rp5 Juta",
-    "cara_ikut": "Hi Teman Pintu, Yuk ikuti giveaway FIND THE TOKENS di X dan menangkan USDT senilai Rp5 juta! Baca mekanisme dan syarat...",
-    "url": "https://blog.pintu.co.id/id/posts/giveaway-find-the-tokens-x-august-2026",
     "is_new": false
   }
 ]
