@@ -1,5 +1,17 @@
 [
   {
+    "id": "423a098c0bef40e4",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+    "ditemukan": "2026-11-30T02:32:13.391305+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+    "is_new": true
+  },
+  {
     "id": "1cf1fc07f0c3d47c",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/3afa938f499d403382d01d0c0644507e",
-    "is_new": false
-  },
-  {
-    "id": "dce2cc313331bfc6",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds RoboStrategy Inc (BOTB), Berkshire Hathaway (BRKBB), KraneShares STAR Market 50 ETF (KSTRB), Direxion Daily 20 Year Treasury Bull 3X ETF (TMFB) and Vistra Corp (VSTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-21",
-    "ditemukan": "2026-10-21T03:32:21.059749+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/b965e028041c4d0fbb4291372f55e4d4",
     "is_new": false
   },
   {
@@ -633,7 +633,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-27-november-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "55c9ccd27a6187b0",
@@ -645,7 +645,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/panduan-mengisi-data-pajak-tin",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "8953f143a9e9192a",
@@ -657,7 +657,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-token-delisting-vic",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "19a7f873e0543eab",
@@ -729,7 +729,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-maintenance-aplikasi-pintu-pada-26-november-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d8992e34fa1c46ed",
