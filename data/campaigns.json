@@ -1,5 +1,17 @@
 [
   {
+    "id": "e0905b0954df7457",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Voucher Drop Pintu: Total Rp5 Juta untuk Trader Tokenized Assets",
+    "ditemukan": "2026-11-30T05:32:21.020133+00:00",
+    "deadline": null,
+    "reward": "Rp5 Juta",
+    "cara_ikut": "Voucher Drop | 30 November 2026Pintu bagi-bagi 70 kode voucher dengan total Rp5.000.000 buat kamu yang beli Tokenized Stocks atau ETF...",
+    "url": "https://blog.pintu.co.id/id/posts/voucher-drop-pintu-total-rp5-juta-untuk-trader-tokenized-assets",
+    "is_new": true
+  },
+  {
     "id": "f1438b257ab361b3",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp70.000",
     "cara_ikut": "● Promo periode 1 - 30 September 2026 Selesaikan misi trading pertamamu di Pintu dan kumpulkan bonus hingga Rp70.000 dalam bentuk...",
     "url": "https://blog.pintu.co.id/id/posts/misi-trading-bonus-emas-us-stocks-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "2e650f411fcb6331",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Transaksi Futures Pertama di Pintu Futures Lite, Dapatkan Bonus XAUT Senilai Rp150.000!",
-    "ditemukan": "2026-11-17T09:32:20.172264+00:00",
-    "deadline": null,
-    "reward": "Rp150.000",
-    "cara_ikut": "Promo periode 1 - 30 September 2026 Lakukan transaksi Futures pertamamu di Pintu Futures Lite, dan dapatkan bonus Rp150.000 dalam bentuk...",
-    "url": "https://blog.pintu.co.id/id/posts/trading-pintu-futures-lite-bonus-september-2026",
     "is_new": false
   }
 ]
