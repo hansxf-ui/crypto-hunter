@@ -1,5 +1,17 @@
 [
   {
+    "id": "200364c3318f6946",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+    "ditemukan": "2026-12-01T02:32:10.824743+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+    "is_new": true
+  },
+  {
     "id": "d1bd5b2e30393a5e",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,6 +21,18 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+    "is_new": false
+  },
+  {
+    "id": "e16bd81df1cae0e9",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+    "ditemukan": "2026-12-01T02:32:10.824842+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/af27d587264a480d85166b57f3460868",
     "is_new": true
   },
   {
@@ -213,30 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/5a326408b6404d69b474f3fab7acfa66",
-    "is_new": false
-  },
-  {
-    "id": "3c065d651446649f",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-26)",
-    "ditemukan": "2026-10-26T06:32:12.985231+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/02d204fc963f4f8687599fc22a13d538",
-    "is_new": false
-  },
-  {
-    "id": "f7f66341252fadf3",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch USDⓈ-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
-    "ditemukan": "2026-10-25T07:32:08.004658+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/5ef55cf8358e4a48b2512a156e89c8e5",
     "is_new": false
   },
   {
