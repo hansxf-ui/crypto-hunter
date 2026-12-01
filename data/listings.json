@@ -480,30 +480,6 @@
     "is_new": false
   },
   {
-    "id": "4e9c4675fa61dbae",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Trading Class INDODAX Balik Lagi di Bulan Desember!",
-    "ditemukan": "2026-12-01T04:32:22.252643+00:00",
-    "deadline": "2026-12-01T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/trading-class-indodax-desember26/",
-    "is_new": true
-  },
-  {
-    "id": "7f71f9b2cc767350",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Install & Review INDODAX, Menangkan Total Hadiah Rp5.000.000 dalam Bentuk USDT!",
-    "ditemukan": "2026-12-01T04:32:22.263926+00:00",
-    "deadline": "2026-12-01T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/install-review-desember-2026/",
-    "is_new": true
-  },
-  {
     "id": "07310300e8e61af8",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -598,6 +574,30 @@
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/informasi-delisting-26-november-2026/",
     "is_new": false
+  },
+  {
+    "id": "fe62e7c29e264a29",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Deposit dengan QRIS Kini Lebih Aman",
+    "ditemukan": "2026-12-01T05:32:17.013182+00:00",
+    "deadline": "2026-11-05T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/deposit-dengan-qris/",
+    "is_new": true
+  },
+  {
+    "id": "d40e3aba9062da5a",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Penutupan Layanan Direct Deposit BCA",
+    "ditemukan": "2026-12-01T05:32:17.013321+00:00",
+    "deadline": "2026-11-05T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/deposit-direct-bca/",
+    "is_new": true
   },
   {
     "id": "8b2f3eb199fa8da7",
