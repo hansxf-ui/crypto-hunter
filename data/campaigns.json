@@ -1,5 +1,17 @@
 [
   {
+    "id": "611bc89e86085428",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Ikuti Community Rank Rally Desember 2026: Naikkan Level & XP Kamu, Amankan Total Hadiah Rp5 Juta!",
+    "ditemukan": "2026-12-01T08:32:19.309329+00:00",
+    "deadline": null,
+    "reward": "Rp5 Juta",
+    "cara_ikut": "Halo Teman Pintu! 👋 Community Rank Rally balik lagi, dan kali ini total hadiahnya naik jadi Rp5.000.000. Semua Level & XP...",
+    "url": "https://blog.pintu.co.id/id/posts/community-rank-rally-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "e0905b0954df7457",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp50.000",
     "cara_ikut": "Promo Staking PTU, Berlaku 2 September - 2 Oktober 2026 Stake PTU di Pintu dan dapatkan voucher Tokopedia gratis hingga Rp50.000....",
     "url": "https://blog.pintu.co.id/id/posts/ptu-staking-benefit-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "0688c5eb1e677f66",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Selesaikan Misi Trading Pertamamu di Pintu, Kumpulkan Bonus Hingga Rp70.000!",
-    "ditemukan": "2026-11-09T08:32:25.691794+00:00",
-    "deadline": null,
-    "reward": "Rp70.000",
-    "cara_ikut": "● Promo periode 1 - 30 September 2026 Selesaikan misi trading pertamamu di Pintu dan kumpulkan bonus hingga Rp70.000 dalam bentuk...",
-    "url": "https://blog.pintu.co.id/id/posts/misi-trading-bonus-emas-us-stocks-september-2026",
     "is_new": false
   }
 ]
