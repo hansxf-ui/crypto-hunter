@@ -480,6 +480,30 @@
     "is_new": false
   },
   {
+    "id": "92e3a6450c3b37d2",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Follow X INDODAX Bisa Dapat Total Hadiah Rp2 Juta!",
+    "ditemukan": "2026-12-02T06:32:14.882748+00:00",
+    "deadline": "2026-12-02T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/giveaway-x-follow-desember-2026/",
+    "is_new": true
+  },
+  {
+    "id": "d49700917c6c9d7f",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Follow Instagram INDODAX Bisa Dapat Total Hadiah Rp2 Juta!",
+    "ditemukan": "2026-12-02T06:32:14.900033+00:00",
+    "deadline": "2026-12-02T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/giveaway-ig-follow-desember-2026/",
+    "is_new": true
+  },
+  {
     "id": "a0528724f6f5bbfe",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -489,7 +513,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/investasi-kripto-dapat-cashback-desember26/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "4e9c4675fa61dbae",
@@ -573,30 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/trading-competition-onelink-onl/",
-    "is_new": false
-  },
-  {
-    "id": "f567dc667a16308a",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Temporary Transition of INDODAX Customer Services at the Millenium Centennial Center Office",
-    "ditemukan": "2026-11-25T05:32:14.255962+00:00",
-    "deadline": "2026-11-25T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/temporary-transition-of-indodax-customer-services-at-the-millenium-centennial-center-office/",
-    "is_new": false
-  },
-  {
-    "id": "8b44eda9d216acea",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Informasi Penyesuaian Biaya Bursa",
-    "ditemukan": "2026-11-24T21:32:21.363883+00:00",
-    "deadline": "2026-11-25T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/informasi-biaya-bursa/",
     "is_new": false
   },
   {
