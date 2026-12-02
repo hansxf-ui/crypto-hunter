@@ -1,5 +1,17 @@
 [
   {
+    "id": "9ee238a85019e3d5",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+    "ditemukan": "2026-12-02T10:32:10.449201+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/2751a27fb79f41968a3273d535b6158c",
+    "is_new": true
+  },
+  {
     "id": "7bfde2ce01c3bf9e",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/3a0a137ca77d4871a5be98734ae76653",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d1ee8c3657f2ad81",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/a259777ee4104befa3daba5c1eadc7b5",
-    "is_new": false
-  },
-  {
-    "id": "d84316ae60669e7a",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-29)",
-    "ditemukan": "2026-10-29T09:32:14.233187+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/784c65be33d44de0b2099cadf8742846",
     "is_new": false
   },
   {
