@@ -1,5 +1,17 @@
 [
   {
+    "id": "7bfde2ce01c3bf9e",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+    "ditemukan": "2026-12-02T09:32:10.285072+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+    "is_new": true
+  },
+  {
     "id": "d1ee8c3657f2ad81",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "200364c3318f6946",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/784c65be33d44de0b2099cadf8742846",
-    "is_new": false
-  },
-  {
-    "id": "71ddbcf119a455f8",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
-    "ditemukan": "2026-10-28T03:32:19.650969+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/3f180bddad424ea5b7a00148433721dc",
     "is_new": false
   },
   {
