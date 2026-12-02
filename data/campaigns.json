@@ -36,6 +36,18 @@
     "is_new": false
   },
   {
+    "id": "c4715a8098bf0edb",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Rp50.000 Saham S&P 500 (SPYX*) untuk Transaksi Beli Pertamamu di Pintu",
+    "ditemukan": "2026-12-02T10:32:21.820897+00:00",
+    "deadline": null,
+    "reward": "Rp50.000",
+    "cara_ikut": "Teman Pintu, transaksi beli pertamamu di Pintu bisa dapat bonus Rp50.000 dalam bentuk saham S&P 500 tertokenisasi (SPYX*). Caranya cukup beli...",
+    "url": "https://blog.pintu.co.id/id/posts/first-trade-bonus-saham-sp500-spyx-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "217712f0b4026300",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": "🏆 Pengumuman PemenangSelamat untuk Para Pemenang Giveaway X September!Rangkaian Giveaway di X Pintu sepanjang September 2026 resmi berakhir! Terima kasih sudah.",
     "url": "https://blog.pintu.co.id/id/posts/twice-a-week-giveaway-x-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "59625728f0c458d2",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "[Promo Tokopedia] Staking PTU, Dapatkan Voucher Tokopedia Gratis di September 2026!",
-    "ditemukan": "2026-11-09T08:32:25.691757+00:00",
-    "deadline": null,
-    "reward": "Rp50.000",
-    "cara_ikut": "Promo Staking PTU, Berlaku 2 September - 2 Oktober 2026 Stake PTU di Pintu dan dapatkan voucher Tokopedia gratis hingga Rp50.000....",
-    "url": "https://blog.pintu.co.id/id/posts/ptu-staking-benefit-september-2026",
     "is_new": false
   }
 ]
