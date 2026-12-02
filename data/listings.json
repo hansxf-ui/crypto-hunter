@@ -1,5 +1,17 @@
 [
   {
+    "id": "d1ee8c3657f2ad81",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will List Monad (MON) with Seed Tag Applied",
+    "ditemukan": "2026-12-02T07:32:08.677363+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+    "is_new": true
+  },
+  {
     "id": "200364c3318f6946",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/3f180bddad424ea5b7a00148433721dc",
-    "is_new": false
-  },
-  {
-    "id": "04685db5c13927e6",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds Applovin Corp (APPB), Bending Spoons (BSPB), GE Vernova Inc (GEVB), GraniteShares 2x Short SK Hynix Daily ETF (SKDDB) and GraniteShares 2x Long SK Hynix Daily ETF (SKUUB) bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-10-28",
-    "ditemukan": "2026-10-28T03:32:19.651050+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/5a326408b6404d69b474f3fab7acfa66",
     "is_new": false
   },
   {
@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/giveaway-x-follow-desember-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d49700917c6c9d7f",
@@ -501,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/giveaway-ig-follow-desember-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "a0528724f6f5bbfe",
