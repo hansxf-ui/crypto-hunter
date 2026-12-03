@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "9ee238a85019e3d5",
@@ -480,6 +480,30 @@
     "is_new": false
   },
   {
+    "id": "bb5c0224c60aef55",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Informasi Aset ApeCoin (APE)",
+    "ditemukan": "2026-12-03T09:32:16.197920+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/informasi-aset-apecoin-ape/",
+    "is_new": true
+  },
+  {
+    "id": "f71598b0d87a473d",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Informasi Delisting 20 Aset Kripto",
+    "ditemukan": "2026-12-03T09:32:16.204163+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/informasi-delisting-10-oktober-2026/",
+    "is_new": true
+  },
+  {
     "id": "ed9fd7d889ae4cc5",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -573,30 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/network-migration-vexanium-vex-mainnet-to-erc20/",
-    "is_new": false
-  },
-  {
-    "id": "b1fce5507660db69",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "ASK ME ANYTHING (AMA) – CRYPTO & LAW",
-    "ditemukan": "2026-11-24T21:32:21.375475+00:00",
-    "deadline": "2026-11-25T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/ask-me-anything-crypto-law/",
-    "is_new": false
-  },
-  {
-    "id": "54b8de7fe89fa284",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Trading Competition OneLink (ONL)",
-    "ditemukan": "2026-11-25T07:32:13.804280+00:00",
-    "deadline": "2026-11-25T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/trading-competition-onelink-onl/",
     "is_new": false
   },
   {
