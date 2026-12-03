@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/loyalty-promo-minggu-ini-3-desember-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d5e4d0eb7152ce49",
@@ -501,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/tukar-daxpoint-dapat-voucher-diskon-uneed/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "be9f5b0130f8ab14",
@@ -513,7 +513,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-potong-rambut-barbersmart/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ff231ab492e24cab",
@@ -525,7 +525,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-natys-restaurant/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "bb5c0224c60aef55",
@@ -624,24 +624,12 @@
     "is_new": false
   },
   {
-    "id": "659c2effd2bb2c4f",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Pengumuman: Keterlambatan Deposit BCA dan BRI 3 Desember 2026",
-    "ditemukan": "2026-12-03T11:32:16.967141+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/pengumuman-keterlambatan-deposit-bca-dan-bri-3-desember-2026",
-    "is_new": false
-  },
-  {
     "id": "dd8d385516998324",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Pintu Listing Aset Tokenized Baru, 27 November 2026",
     "ditemukan": "2026-11-30T09:32:22.990510+00:00",
-    "deadline": "2026-12-03T00:00:00",
+    "deadline": "2026-11-27T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-27-november-2026",
@@ -742,5 +730,17 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-maintenance-aplikasi-pintu-pada-26-november-2026",
     "is_new": false
+  },
+  {
+    "id": "d8992e34fa1c46ed",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Pintu Listing Aset Tokenized Baru, 13 November 2026",
+    "ditemukan": "2026-12-03T14:32:21.906061+00:00",
+    "deadline": "2026-11-16T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-13-november-2026",
+    "is_new": true
   }
 ]
