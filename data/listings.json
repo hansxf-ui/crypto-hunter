@@ -1,5 +1,17 @@
 [
   {
+    "id": "c43d105ce7bd268d",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+    "ditemukan": "2026-12-03T06:32:09.776833+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+    "is_new": true
+  },
+  {
     "id": "9ee238a85019e3d5",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/2751a27fb79f41968a3273d535b6158c",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "7bfde2ce01c3bf9e",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
-    "is_new": false
-  },
-  {
-    "id": "015b0f94715eec61",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
-    "ditemukan": "2026-10-29T12:32:12.269111+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/a259777ee4104befa3daba5c1eadc7b5",
     "is_new": false
   },
   {
@@ -480,27 +480,27 @@
     "is_new": false
   },
   {
-    "id": "92e3a6450c3b37d2",
+    "id": "ed9fd7d889ae4cc5",
     "kategori": "listing",
     "exchange": "Indodax",
-    "judul": "Follow X INDODAX Bisa Dapat Total Hadiah Rp2 Juta!",
-    "ditemukan": "2026-12-02T06:32:14.882748+00:00",
-    "deadline": "2026-12-02T00:00:00",
+    "judul": "Follow Instagram INDODAX Bisa Dapat Total Hadiah Rp3 Juta!",
+    "ditemukan": "2026-12-03T04:32:15.146130+00:00",
+    "deadline": "2026-12-03T00:00:00",
     "reward": null,
     "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/giveaway-x-follow-desember-2026/",
+    "url": "https://blog.indodax.com/id_ID/follow-instagram-giveaway-desember-2026/",
     "is_new": false
   },
   {
-    "id": "d49700917c6c9d7f",
+    "id": "527eb0f549dc7e26",
     "kategori": "listing",
     "exchange": "Indodax",
-    "judul": "Follow Instagram INDODAX Bisa Dapat Total Hadiah Rp2 Juta!",
-    "ditemukan": "2026-12-02T06:32:14.900033+00:00",
-    "deadline": "2026-12-02T00:00:00",
+    "judul": "Follow X INDODAX Bisa Dapat Total Hadiah Rp3 Juta!",
+    "ditemukan": "2026-12-03T04:32:15.149425+00:00",
+    "deadline": "2026-12-03T00:00:00",
     "reward": null,
     "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/giveaway-ig-follow-desember-2026/",
+    "url": "https://blog.indodax.com/id_ID/follow-x-giveaway-desember-2026/",
     "is_new": false
   },
   {
