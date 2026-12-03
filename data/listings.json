@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/informasi-aset-apecoin-ape/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f71598b0d87a473d",
@@ -501,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/informasi-delisting-10-oktober-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ed9fd7d889ae4cc5",
@@ -624,12 +624,24 @@
     "is_new": false
   },
   {
+    "id": "659c2effd2bb2c4f",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Pengumuman: Keterlambatan Deposit BCA dan BRI 3 Desember 2026",
+    "ditemukan": "2026-12-03T11:32:16.967141+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pengumuman-keterlambatan-deposit-bca-dan-bri-3-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "dd8d385516998324",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Pintu Listing Aset Tokenized Baru, 27 November 2026",
     "ditemukan": "2026-11-30T09:32:22.990510+00:00",
-    "deadline": "2026-11-27T00:00:00",
+    "deadline": "2026-12-03T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-27-november-2026",
@@ -729,18 +741,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-maintenance-aplikasi-pintu-pada-26-november-2026",
-    "is_new": false
-  },
-  {
-    "id": "d8992e34fa1c46ed",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Pintu Listing Aset Tokenized Baru, 13 November 2026",
-    "ditemukan": "2026-11-13T16:32:14.003022+00:00",
-    "deadline": "2026-11-16T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-13-november-2026",
     "is_new": false
   }
 ]
