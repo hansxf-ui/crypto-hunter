@@ -480,6 +480,54 @@
     "is_new": false
   },
   {
+    "id": "35e6098c3428789f",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "LOYALTY PROMO MINGGU INI!",
+    "ditemukan": "2026-12-03T12:32:23.539623+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/loyalty-promo-minggu-ini-3-desember-2026/",
+    "is_new": true
+  },
+  {
+    "id": "d5e4d0eb7152ce49",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Promo INDODAX x UNEED",
+    "ditemukan": "2026-12-03T12:32:23.548686+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/tukar-daxpoint-dapat-voucher-diskon-uneed/",
+    "is_new": true
+  },
+  {
+    "id": "be9f5b0130f8ab14",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Promo INDODAX X Barbersmart",
+    "ditemukan": "2026-12-03T12:32:23.548914+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-potong-rambut-barbersmart/",
+    "is_new": true
+  },
+  {
+    "id": "ff231ab492e24cab",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Promo INDODAX X Natys Restaurant by COCO Group",
+    "ditemukan": "2026-12-03T12:32:23.549086+00:00",
+    "deadline": "2026-12-03T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-natys-restaurant/",
+    "is_new": true
+  },
+  {
     "id": "bb5c0224c60aef55",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -552,54 +600,6 @@
     "is_new": false
   },
   {
-    "id": "7f71f9b2cc767350",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Install & Review INDODAX, Menangkan Total Hadiah Rp5.000.000 dalam Bentuk USDT!",
-    "ditemukan": "2026-12-01T06:32:16.745497+00:00",
-    "deadline": "2026-12-01T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/install-review-desember-2026/",
-    "is_new": false
-  },
-  {
-    "id": "07310300e8e61af8",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Informasi Aset Fusionist (ACE)",
-    "ditemukan": "2026-11-26T07:32:13.623765+00:00",
-    "deadline": "2026-11-26T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/informasi-aset-fusionist-ace/",
-    "is_new": false
-  },
-  {
-    "id": "f08c473bd9410ec0",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Informasi Aset CyberConnect (CYBER)",
-    "ditemukan": "2026-11-26T07:32:13.627330+00:00",
-    "deadline": "2026-11-26T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/informasi-aset-cyberconnect-cyber/",
-    "is_new": false
-  },
-  {
-    "id": "7f9b35a3bd908517",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Network Migration Vexanium (VEX) Mainnet to ERC20",
-    "ditemukan": "2026-11-25T10:32:15.475252+00:00",
-    "deadline": "2026-11-25T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/network-migration-vexanium-vex-mainnet-to-erc20/",
-    "is_new": false
-  },
-  {
     "id": "8b2f3eb199fa8da7",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -633,7 +633,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-keterlambatan-deposit-bca-dan-bri-3-desember-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "dd8d385516998324",
