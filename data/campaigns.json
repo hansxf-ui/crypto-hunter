@@ -24,6 +24,18 @@
     "is_new": false
   },
   {
+    "id": "4579313984711785",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Trading di Futures, Bonus BTC Game Credit",
+    "ditemukan": "2026-12-06T04:32:20.026850+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": "Hi Teman Pintu! BTC Price Game balik lagi di Desember. Setiap kamu trading di Pintu Futures minimal US$50, kamu dapat bonus...",
+    "url": "https://blog.pintu.co.id/id/posts/trading-di-futures-bonus-btc-game-credit-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "f1438b257ab361b3",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp15 Juta",
     "cara_ikut": "Hi Teman Pintu! Ada kabar besar dari komunitas hari ini: semua role di Telegram dan Discord Pintu kami reset. Papan tulisnya...",
     "url": "https://blog.pintu.co.id/id/posts/community-quest-pintu-odyssey-chapter-1",
-    "is_new": false
-  },
-  {
-    "id": "e5382da00ebeaae4",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Ikuti Rangkaian Giveaway di X Pintu, Menangkan Hadiah Jutaan Rupiah!",
-    "ditemukan": "2026-11-09T08:32:25.691726+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": "🏆 Pengumuman PemenangSelamat untuk Para Pemenang Giveaway X September!Rangkaian Giveaway di X Pintu sepanjang September 2026 resmi berakhir! Terima kasih sudah.",
-    "url": "https://blog.pintu.co.id/id/posts/twice-a-week-giveaway-x-september-2026",
     "is_new": false
   }
 ]
