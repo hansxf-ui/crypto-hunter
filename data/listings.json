@@ -1,5 +1,17 @@
 [
   {
+    "id": "a935e3a1132e5238",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+    "ditemukan": "2026-12-07T10:32:10.811619+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8",
+    "is_new": true
+  },
+  {
     "id": "c43d105ce7bd268d",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/e7a88ff576b541608d0845f3b666ec66",
-    "is_new": false
-  },
-  {
-    "id": "ad552b388c74621c",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch USDⓈ-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
-    "ditemukan": "2026-11-11T09:32:08.473650+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/2d89a5966b174a2689ab2c2a15db1757",
     "is_new": false
   },
   {
