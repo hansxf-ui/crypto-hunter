@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "14d58ba8ec53f477",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Migrasi Jaringan Aset Kripto PNUT Solana ke Robinhood Chain",
+    "ditemukan": "2026-12-08T07:32:13.919945+00:00",
+    "deadline": "2026-12-08T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/migrasi-pnut-solana-ke-robinhood-chain/",
+    "is_new": true
+  },
+  {
     "id": "f7da763bdd488d61",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -489,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/listing-9-desember-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "25cf2aa62178facf",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/informasi-delisting-10-oktober-2026/",
-    "is_new": false
-  },
-  {
-    "id": "ed9fd7d889ae4cc5",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Follow Instagram INDODAX Bisa Dapat Total Hadiah Rp3 Juta!",
-    "ditemukan": "2026-12-05T04:32:14.699437+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/follow-instagram-giveaway-desember-2026/",
     "is_new": false
   },
   {
