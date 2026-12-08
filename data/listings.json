@@ -1,5 +1,17 @@
 [
   {
+    "id": "cd99478bb0972c5d",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+    "ditemukan": "2026-12-08T10:32:08.178252+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/f06c83e4cb8c49b49920120335584004",
+    "is_new": true
+  },
+  {
     "id": "788eb0e17f1e3d45",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "a935e3a1132e5238",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/e559d54271c748e080ba4180d453ea1b",
-    "is_new": false
-  },
-  {
-    "id": "8708309e521b0c4e",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert - 2026-11-18",
-    "ditemukan": "2026-11-18T03:32:10.532858+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
     "is_new": false
   },
   {
@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/system-upgrade-des26/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "14d58ba8ec53f477",
