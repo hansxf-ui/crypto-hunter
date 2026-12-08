@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "c43d105ce7bd268d",
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "f7da763bdd488d61",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "FLUID Listing di INDODAX",
+    "ditemukan": "2026-12-08T05:32:15.203372+00:00",
+    "deadline": "2026-12-08T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/listing-9-desember-2026/",
+    "is_new": true
+  },
+  {
     "id": "25cf2aa62178facf",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/follow-instagram-giveaway-desember-2026/",
-    "is_new": false
-  },
-  {
-    "id": "527eb0f549dc7e26",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Follow X INDODAX Bisa Dapat Total Hadiah Rp3 Juta!",
-    "ditemukan": "2026-12-05T04:32:14.699585+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/follow-x-giveaway-desember-2026/",
     "is_new": false
   },
   {
