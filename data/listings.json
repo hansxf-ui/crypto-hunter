@@ -1,5 +1,17 @@
 [
   {
+    "id": "788eb0e17f1e3d45",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+    "ditemukan": "2026-12-08T09:32:11.132999+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+    "is_new": true
+  },
+  {
     "id": "a935e3a1132e5238",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/a3ffb6df9de942a9bb40e19f904041e6",
-    "is_new": false
-  },
-  {
-    "id": "ed70d8bd5eb0e7fb",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-12)",
-    "ditemukan": "2026-11-11T10:32:09.281604+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/e7a88ff576b541608d0845f3b666ec66",
     "is_new": false
   },
   {
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "9b5673e352db3fb1",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Optimalisasi Sistem & Performa Layanan INDODAX",
+    "ditemukan": "2026-12-08T09:32:16.220613+00:00",
+    "deadline": "2026-12-08T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/system-upgrade-des26/",
+    "is_new": true
+  },
+  {
     "id": "14d58ba8ec53f477",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -489,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/migrasi-pnut-solana-ke-robinhood-chain/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f7da763bdd488d61",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/informasi-aset-apecoin-ape/",
-    "is_new": false
-  },
-  {
-    "id": "f71598b0d87a473d",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Informasi Delisting 20 Aset Kripto",
-    "ditemukan": "2026-12-05T04:32:14.699292+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/informasi-delisting-10-oktober-2026/",
     "is_new": false
   },
   {
