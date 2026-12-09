@@ -1,5 +1,17 @@
 [
   {
+    "id": "9a7c30a3029ce577",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Analisa Chart SPCXx, Raih Kesempatan Menang Total Hadiah Senilai Rp1 Juta!",
+    "ditemukan": "2026-12-09T07:32:19.687830+00:00",
+    "deadline": null,
+    "reward": "Rp1 Juta",
+    "cara_ikut": "Hai Teman Pintu, Chart Arena hadir lagi! Kali ini kamu ditantang beradu analisa membaca chart dan memprediksi harga penutupan (close price)...",
+    "url": "https://blog.pintu.co.id/id/posts/chart-arena-spcxx-edition-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "611bc89e86085428",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": "Promo Pintu Earn, Berlaku 14 September - 13 Oktober 2026 Simpan USDT atau USDC kamu di Pintu Earn Locked 90 Hari...",
     "url": "https://blog.pintu.co.id/id/posts/promo-earn-usdt-usdc-locked-90-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "ee7ee6e916fe34b7",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Community Quest – Pintu Odyssey Chapter I: Ikuti dan Rebut Hadiah Senilai Total Rp15 Juta!",
-    "ditemukan": "2026-11-09T08:32:25.691676+00:00",
-    "deadline": null,
-    "reward": "Rp15 Juta",
-    "cara_ikut": "Hi Teman Pintu! Ada kabar besar dari komunitas hari ini: semua role di Telegram dan Discord Pintu kami reset. Papan tulisnya...",
-    "url": "https://blog.pintu.co.id/id/posts/community-quest-pintu-odyssey-chapter-1",
     "is_new": false
   }
 ]
