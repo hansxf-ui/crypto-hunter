@@ -624,24 +624,12 @@
     "is_new": false
   },
   {
-    "id": "bb1a31f5e3473ee0",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Pintu Listing Aset Tokenized Baru, 9 Desember 2026",
-    "ditemukan": "2026-12-09T13:32:20.033401+00:00",
-    "deadline": "2026-12-09T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-9-desember-2026",
-    "is_new": true
-  },
-  {
     "id": "659c2effd2bb2c4f",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Pengumuman: Keterlambatan Deposit BCA dan BRI 3 Desember 2026",
     "ditemukan": "2026-12-03T17:32:18.986138+00:00",
-    "deadline": "2026-12-09T00:00:00",
+    "deadline": "2026-12-03T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-keterlambatan-deposit-bca-dan-bri-3-desember-2026",
@@ -742,5 +730,17 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-token-rebranding-cpool-menjadi-clear",
     "is_new": false
+  },
+  {
+    "id": "bded1a30642f72a1",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Maintenance Aplikasi Pintu Telah Selesai",
+    "ditemukan": "2026-12-09T14:32:18.399661+00:00",
+    "deadline": "2026-11-18T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pengumuman-maintenance-aplikasi-pintu-pada-26-november-2026",
+    "is_new": true
   }
 ]
