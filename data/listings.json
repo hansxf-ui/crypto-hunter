@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "28984d3ec5c70ae0",
@@ -480,6 +480,30 @@
     "is_new": false
   },
   {
+    "id": "e77793adbaa443f2",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Promo INDODAX x FDC Dental Clinic: Signature Scaling + General Check Up Hanya Rp145.000",
+    "ditemukan": "2026-12-10T10:33:02.960028+00:00",
+    "deadline": "2026-12-10T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-fdc/",
+    "is_new": true
+  },
+  {
+    "id": "1a3686280b2a1d86",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Perubahan Alamat Deposit Aset Kripto KAIA dan Seluruh Aset Kripto di Jaringan KAIA",
+    "ditemukan": "2026-12-10T10:33:02.964192+00:00",
+    "deadline": "2026-12-10T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/deposit-kaia/",
+    "is_new": true
+  },
+  {
     "id": "069c18f9ef739b0a",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -573,30 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/loyalty-promo-minggu-ini-3-desember-2026/",
-    "is_new": false
-  },
-  {
-    "id": "d5e4d0eb7152ce49",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Promo INDODAX x UNEED",
-    "ditemukan": "2026-12-05T04:32:14.698823+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/tukar-daxpoint-dapat-voucher-diskon-uneed/",
-    "is_new": false
-  },
-  {
-    "id": "be9f5b0130f8ab14",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Promo INDODAX X Barbersmart",
-    "ditemukan": "2026-12-05T04:32:14.698973+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-potong-rambut-barbersmart/",
     "is_new": false
   },
   {
