@@ -1,5 +1,17 @@
 [
   {
+    "id": "379204caa344fd3f",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Resume Listing of Predict (PREDICT)",
+    "ditemukan": "2026-12-10T07:32:12.177023+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+    "is_new": true
+  },
+  {
     "id": "28984d3ec5c70ae0",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/b267fc0660104973be898182153a9b5d",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cd99478bb0972c5d",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/830c320848af4257812d5b6e99e031f9",
-    "is_new": false
-  },
-  {
-    "id": "3a7450a22920b6ca",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-18)",
-    "ditemukan": "2026-11-18T09:32:10.388790+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/e881bca4de484755b172ec53141bd422",
     "is_new": false
   },
   {
