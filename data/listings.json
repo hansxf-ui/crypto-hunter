@@ -1,5 +1,17 @@
 [
   {
+    "id": "17da85c66a177e34",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+    "ditemukan": "2026-12-11T10:32:10.120368+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+    "is_new": true
+  },
+  {
     "id": "379204caa344fd3f",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/c4a6afb79b32434a88e826b9632242c0",
-    "is_new": false
-  },
-  {
-    "id": "c7f4da16fd5dbfd4",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds Anthropic (ANTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-11-19",
-    "ditemukan": "2026-11-19T17:32:10.054557+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/830c320848af4257812d5b6e99e031f9",
     "is_new": false
   },
   {
