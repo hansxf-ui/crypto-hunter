@@ -1,5 +1,17 @@
 [
   {
+    "id": "b172651c6ad86cac",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Ikuti Giveaway di X Pintu Sepanjang Desember 2026, Menangkan Hadiahnya!",
+    "ditemukan": "2026-12-11T07:32:22.763885+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": "Hi Teman Pintu, Yuk ikutan rangkaian giveaway yang berlangsung di X @PintuID sepanjang Desember 2026. Menangkan hadiahnya di setiap giveaway! Cek...",
+    "url": "https://blog.pintu.co.id/id/posts/explain-giveaway-x-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "9a7c30a3029ce577",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp2 Juta",
     "cara_ikut": "Hi Teman Pintu, Chart Arena is here! Kali ini kita naik level: bukan sekadar tebak harga, tapi adu analisa kamu soal...",
     "url": "https://blog.pintu.co.id/id/posts/adu-analisa-chart-nvdax-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "24c8e63bd01b73d4",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Promo Pintu Earn: Imbal Hasil USDT & USDC Sampai Setara 4,5% per Tahun",
-    "ditemukan": "2026-11-09T08:32:25.691639+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": "Promo Pintu Earn, Berlaku 14 September - 13 Oktober 2026 Simpan USDT atau USDC kamu di Pintu Earn Locked 90 Hari...",
-    "url": "https://blog.pintu.co.id/id/posts/promo-earn-usdt-usdc-locked-90-september-2026",
     "is_new": false
   }
 ]
