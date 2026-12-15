@@ -1,5 +1,17 @@
 [
   {
+    "id": "ffe37574415a7ce0",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+    "ditemukan": "2026-12-15T08:32:08.031427+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+    "is_new": true
+  },
+  {
     "id": "17da85c66a177e34",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
-    "is_new": false
-  },
-  {
-    "id": "78d009b1cf547a69",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
-    "ditemukan": "2026-11-19T17:32:10.054486+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/c4a6afb79b32434a88e826b9632242c0",
     "is_new": false
   },
   {
@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/listing-16-desember-2026/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e77793adbaa443f2",
