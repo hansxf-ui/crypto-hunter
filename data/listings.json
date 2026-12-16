@@ -1,5 +1,17 @@
 [
   {
+    "id": "6a2cc3a943ef70da",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+    "ditemukan": "2026-12-16T02:32:11.644976+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+    "is_new": true
+  },
+  {
     "id": "3ca9ed1c14feb4f9",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ffe37574415a7ce0",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
-    "is_new": false
-  },
-  {
-    "id": "ea5a69d57be305df",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Launch Stock Options on Anthropic (ANT)",
-    "ditemukan": "2026-11-23T14:32:14.556666+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/b3eb06ad744b4398911a103d94d288c6",
     "is_new": false
   },
   {
