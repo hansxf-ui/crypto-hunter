@@ -1,5 +1,17 @@
 [
   {
+    "id": "b2a0c5778d2ba7dc",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+    "ditemukan": "2026-12-16T09:32:11.701321+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+    "is_new": true
+  },
+  {
     "id": "6a2cc3a943ef70da",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
-    "is_new": false
-  },
-  {
-    "id": "edee133512a5e0af",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-25",
-    "ditemukan": "2026-11-25T03:32:09.107362+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/94eb40096c2d44179a3e48fd4e5bf3d4",
     "is_new": false
   },
   {
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "18ccdb0c14f79bc8",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Layanan Nasabah INDODAX Kini Berada di Ratu Plaza!",
+    "ditemukan": "2026-12-16T09:32:17.602755+00:00",
+    "deadline": "2026-12-16T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/layanan-nasabah-baru/",
+    "is_new": true
+  },
+  {
     "id": "b0a9eb28ea48fa39",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/update-merger-stg-ke-zro/",
-    "is_new": false
-  },
-  {
-    "id": "ff231ab492e24cab",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Promo INDODAX X Natys Restaurant by COCO Group",
-    "ditemukan": "2026-12-14T06:39:25.275396+00:00",
-    "deadline": "2026-12-04T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-natys-restaurant-by-coco-group/",
     "is_new": false
   },
   {
