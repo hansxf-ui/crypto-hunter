@@ -1,5 +1,17 @@
 [
   {
+    "id": "3ca9ed1c14feb4f9",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+    "ditemukan": "2026-12-16T01:32:18.209787+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+    "is_new": true
+  },
+  {
     "id": "ffe37574415a7ce0",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "17da85c66a177e34",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/b3eb06ad744b4398911a103d94d288c6",
-    "is_new": false
-  },
-  {
-    "id": "f9a797113308b38d",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-11-20)",
-    "ditemukan": "2026-11-20T06:32:09.019115+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/5947f1c3a2904daab60fa896fe0fafea",
     "is_new": false
   },
   {
