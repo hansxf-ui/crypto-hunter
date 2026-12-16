@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "cc7209ed5590d688",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Informasi Layanan Nasabah INDODAX",
+    "ditemukan": "2026-12-16T12:32:16.518399+00:00",
+    "deadline": "2026-12-16T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/informasi-layanan-nasabah-indodax/",
+    "is_new": true
+  },
+  {
     "id": "b0a9eb28ea48fa39",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -588,18 +600,6 @@
     "is_new": false
   },
   {
-    "id": "ff231ab492e24cab",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Promo INDODAX X Natys Restaurant by COCO Group",
-    "ditemukan": "2026-12-16T10:32:27.869275+00:00",
-    "deadline": "2026-12-04T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-natys-restaurant-by-coco-group/",
-    "is_new": false
-  },
-  {
     "id": "8b2f3eb199fa8da7",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -633,7 +633,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-token-delisting-pnut",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f7c8c97c49214102",
@@ -645,7 +645,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/klarifikasi-pintu-terkait-klaim-kebocoran-data",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "07397785cff2ae43",
@@ -657,7 +657,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/cara-mengajukan-pengembalian-aset-tidak-didukung",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "bb1a31f5e3473ee0",
