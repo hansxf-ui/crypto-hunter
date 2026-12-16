@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3ca9ed1c14feb4f9",
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "b0a9eb28ea48fa39",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Update Migrasi Jaringan Vexanium (VEX) Mainnet ke ERC20",
+    "ditemukan": "2026-12-16T06:32:19.705882+00:00",
+    "deadline": "2026-12-16T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/update-migrasi-jaringan-vexanium-vex-mainnet-ke-erc20/",
+    "is_new": true
+  },
+  {
     "id": "b174e7856e949322",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-natys-restaurant-by-coco-group/",
-    "is_new": false
-  },
-  {
-    "id": "35e6098c3428789f",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "LOYALTY PROMO MINGGU INI!",
-    "ditemukan": "2026-12-14T06:39:25.275898+00:00",
-    "deadline": "2026-12-03T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/loyalty-promo-minggu-ini-3-desember-2026/",
     "is_new": false
   },
   {
