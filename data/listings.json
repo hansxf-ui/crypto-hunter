@@ -249,7 +249,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5a0c4ea24a33db49",
@@ -261,7 +261,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5e8dbce923f840f1",
@@ -273,7 +273,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-grvt-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "073e7b5988ab725a",
@@ -285,7 +285,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-aeon-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "20db8f849b6da73e",
@@ -297,7 +297,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-cards-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f508e083ced0dbb9",
@@ -309,7 +309,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "a79111c29d7e4706",
@@ -321,7 +321,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "97e6117fe98821fe",
@@ -333,7 +333,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-re-re-for-spot-trading-and-convert-pre-market-futures-to-standard-perpetual-futures",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "77170a1b38a2e804",
@@ -345,7 +345,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-completed-ton-token-migration",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f11df91dcbb359c3",
@@ -357,7 +357,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-gram-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "1392d0485372c049",
@@ -369,7 +369,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-irys-usdt-irys-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "7df4783b0c9e6d15",
@@ -381,7 +381,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-irys-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "b82c1a33b5b6f896",
@@ -393,7 +393,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "157ea5aad51b7924",
@@ -405,7 +405,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-ai-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "823702317ac7f220",
@@ -417,7 +417,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-pros-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "754f30f49adf526a",
@@ -429,7 +429,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-pros-usdt-pharos-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ba0080a7b2b1da0f",
@@ -441,7 +441,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-pi-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "15dd532b5d9841f7",
@@ -453,7 +453,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-edge-edgex-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ff99571c353e8e2e",
@@ -465,7 +465,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-edge-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f9051f55bdd12885",
@@ -477,6 +477,18 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-mega-usd-for-spot-trading",
+    "is_new": false
+  },
+  {
+    "id": "c0379e4be7562f46",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Nginep Lebih Hemat dengan Potongan Rp200.000 di Santika Indonesia Hotels & Resorts",
+    "ditemukan": "2026-12-17T09:32:52.335083+00:00",
+    "deadline": "2026-12-17T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-santika/",
     "is_new": true
   },
   {
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/update-merger-velofin-aero-ke-aero/",
-    "is_new": false
-  },
-  {
-    "id": "0cb4ab0c07300d7a",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Update Merger Stargate Finance (STG) ke LayerZero (ZRO)",
-    "ditemukan": "2026-12-14T06:39:25.275090+00:00",
-    "deadline": "2026-12-04T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/update-merger-stg-ke-zro/",
     "is_new": false
   },
   {
