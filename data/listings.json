@@ -480,18 +480,6 @@
     "is_new": false
   },
   {
-    "id": "c0379e4be7562f46",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Nginep Lebih Hemat dengan Potongan Rp200.000 di Santika Indonesia Hotels & Resorts",
-    "ditemukan": "2026-12-17T09:32:52.335083+00:00",
-    "deadline": "2026-12-17T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-santika/",
-    "is_new": true
-  },
-  {
     "id": "cc7209ed5590d688",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -598,6 +586,18 @@
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/update-merger-velofin-aero-ke-aero/",
     "is_new": false
+  },
+  {
+    "id": "0cb4ab0c07300d7a",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Update Merger Stargate Finance (STG) ke LayerZero (ZRO)",
+    "ditemukan": "2026-12-17T10:32:16.983309+00:00",
+    "deadline": "2026-12-04T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/update-merger-stg-ke-zro/",
+    "is_new": true
   },
   {
     "id": "8b2f3eb199fa8da7",
