@@ -1,5 +1,17 @@
 [
   {
+    "id": "263c9e18699df9d5",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+    "ditemukan": "2026-12-18T10:32:11.463729+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+    "is_new": true
+  },
+  {
     "id": "b2a0c5778d2ba7dc",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/81280e617df24bf7a35ac5f109b1065a",
-    "is_new": false
-  },
-  {
-    "id": "e8017253b132bc58",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
-    "ditemukan": "2026-11-25T03:32:09.107303+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/bbad3eb0d13f4a90954a38797b9077de",
     "is_new": false
   },
   {
@@ -488,8 +488,8 @@
     "deadline": "2026-12-18T00:00:00",
     "reward": null,
     "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/tukarkan-dax-point-sekarang-di-indodax-dapatkan-uneed-wall-charger-35w/",
-    "is_new": true
+    "url": "https://blog.indodax.com/id_ID/promo-uneed2/",
+    "is_new": false
   },
   {
     "id": "a5082efea035a4cb",
@@ -501,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-dogville/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "96fd6ab78744cf8c",
@@ -513,7 +513,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-undeed1/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "c0379e4be7562f46",
