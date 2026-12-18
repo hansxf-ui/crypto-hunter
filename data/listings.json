@@ -480,6 +480,42 @@
     "is_new": false
   },
   {
+    "id": "5c01304f6d090389",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Tukarkan DAX Point Sekarang di INDODAX: Dapatkan UNEED Wall Charger 35W!",
+    "ditemukan": "2026-12-18T03:32:25.671193+00:00",
+    "deadline": "2026-12-18T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/tukarkan-dax-point-sekarang-di-indodax-dapatkan-uneed-wall-charger-35w/",
+    "is_new": true
+  },
+  {
+    "id": "a5082efea035a4cb",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Diskon 20% di Dogville Bali untuk Pengguna INDODAX Terverifikasi",
+    "ditemukan": "2026-12-18T03:32:25.676922+00:00",
+    "deadline": "2026-12-18T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-dogville/",
+    "is_new": true
+  },
+  {
+    "id": "96fd6ab78744cf8c",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Tukarkan DAX Point Sekarang dengan UNEED Wireless CompactBox WN10",
+    "ditemukan": "2026-12-18T03:32:25.679230+00:00",
+    "deadline": "2026-12-18T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-undeed1/",
+    "is_new": true
+  },
+  {
     "id": "c0379e4be7562f46",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -489,7 +525,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-santika/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cc7209ed5590d688",
@@ -561,42 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/nobu-jaecoo/",
-    "is_new": false
-  },
-  {
-    "id": "14d58ba8ec53f477",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Migrasi Jaringan Aset Kripto PNUT Solana ke Robinhood Chain",
-    "ditemukan": "2026-12-14T06:39:25.274252+00:00",
-    "deadline": "2026-12-08T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/migrasi-jaringan-pnut-solana-ke-robinhood-chain/",
-    "is_new": false
-  },
-  {
-    "id": "f7da763bdd488d61",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "FLUID Listing di INDODAX",
-    "ditemukan": "2026-12-14T06:39:25.274548+00:00",
-    "deadline": "2026-12-08T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/listing-9-desember-2026/",
-    "is_new": false
-  },
-  {
-    "id": "25cf2aa62178facf",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Update Merger Velodrome Finance (VELOFIN) dan Aerodrome Finance (AERO) ke Aero (AERO)",
-    "ditemukan": "2026-12-14T06:39:25.274836+00:00",
-    "deadline": "2026-12-04T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/update-merger-velofin-aero-ke-aero/",
     "is_new": false
   },
   {
