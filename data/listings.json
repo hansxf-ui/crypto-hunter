@@ -1,5 +1,17 @@
 [
   {
+    "id": "faa599f4d313355c",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+    "ditemukan": "2026-12-21T10:32:25.009648+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+    "is_new": true
+  },
+  {
     "id": "263c9e18699df9d5",
     "kategori": "listing",
     "exchange": "Binance",
@@ -9,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "b2a0c5778d2ba7dc",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
-    "is_new": false
-  },
-  {
-    "id": "1cf1fc07f0c3d47c",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
-    "ditemukan": "2026-11-26T06:32:11.454032+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/81280e617df24bf7a35ac5f109b1065a",
     "is_new": false
   },
   {
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "339bde8daf8f11b6",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Perubahan Contract Address Aset Kripto Fusionist (ACE)",
+    "ditemukan": "2026-12-21T10:32:30.809133+00:00",
+    "deadline": "2026-12-21T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/perubahan-contract-address-fusionist-ace/",
+    "is_new": true
+  },
+  {
     "id": "5c01304f6d090389",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/deposit-kaia/",
-    "is_new": false
-  },
-  {
-    "id": "069c18f9ef739b0a",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Deposit via Virtual Account Nobu Bank, Kumpulkan Poin & Menangkan 1 Unit Mobil Jaecoo J5 EV!",
-    "ditemukan": "2026-12-14T06:39:25.273968+00:00",
-    "deadline": "2026-12-09T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/nobu-jaecoo/",
     "is_new": false
   },
   {
