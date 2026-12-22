@@ -1,5 +1,17 @@
 [
   {
+    "id": "96b259cbd9fb8b06",
+    "kategori": "listing",
+    "exchange": "Binance",
+    "judul": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+    "ditemukan": "2026-12-22T11:32:11.484893+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+    "is_new": true
+  },
+  {
     "id": "faa599f4d313355c",
     "kategori": "listing",
     "exchange": "Binance",
@@ -225,18 +237,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/af27d587264a480d85166b57f3460868",
-    "is_new": false
-  },
-  {
-    "id": "423a098c0bef40e4",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
-    "ditemukan": "2026-11-30T02:32:13.391305+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
     "is_new": false
   },
   {
@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/deposit-withdrawal-natal-tahun-baru-2027/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "339bde8daf8f11b6",
