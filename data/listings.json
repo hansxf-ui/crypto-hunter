@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "263c9e18699df9d5",
@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "58e51e1d9ab66d08",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Deposit & Withdrawal INDODAX Selama Natal dan Tahun Baru 2027",
+    "ditemukan": "2026-12-22T05:32:24.959789+00:00",
+    "deadline": "2026-12-22T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/deposit-withdrawal-natal-tahun-baru-2027/",
+    "is_new": true
+  },
+  {
     "id": "339bde8daf8f11b6",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -489,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/perubahan-contract-address-fusionist-ace/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5c01304f6d090389",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-fdc/",
-    "is_new": false
-  },
-  {
-    "id": "1a3686280b2a1d86",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Perubahan Alamat Deposit Aset Kripto KAIA dan Seluruh Aset Kripto di Jaringan KAIA",
-    "ditemukan": "2026-12-14T06:39:25.273625+00:00",
-    "deadline": "2026-12-10T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/deposit-kaia/",
     "is_new": false
   },
   {
