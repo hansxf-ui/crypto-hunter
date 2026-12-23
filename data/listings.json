@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "58e51e1d9ab66d08",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Deposit & Withdrawal INDODAX Selama Natal dan Tahun Baru 2027",
+    "ditemukan": "2026-12-23T14:32:16.556397+00:00",
+    "deadline": "2026-12-23T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/deposit-withdrawal-selama-natal-tahun-baru-2027/",
+    "is_new": true
+  },
+  {
     "id": "1898c7d5210daa69",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -588,18 +600,6 @@
     "is_new": false
   },
   {
-    "id": "e77793adbaa443f2",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Promo INDODAX x FDC Dental Clinic: Signature Scaling + General Check Up Hanya Rp145.000",
-    "ditemukan": "2026-12-23T13:32:15.923455+00:00",
-    "deadline": "2026-12-10T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-fdc/",
-    "is_new": true
-  },
-  {
     "id": "8b2f3eb199fa8da7",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -624,36 +624,12 @@
     "is_new": false
   },
   {
-    "id": "f6af46cef8b3ba3e",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Waspada Penipuan yang Mengatasnamakan Pintu",
-    "ditemukan": "2026-12-23T11:32:25.066610+00:00",
-    "deadline": "2026-12-23T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/waspada-penipuan-mengatasnamakan-pintu",
-    "is_new": false
-  },
-  {
-    "id": "90f9dc56d02b11eb",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Penyesuaian Limit Penarikan Selama Libur Natal dan Tahun Baru",
-    "ditemukan": "2026-12-23T11:32:25.066958+00:00",
-    "deadline": "2026-12-23T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/penyesuaian-limit-penarikan-libur-natal-tahun-baru-2026",
-    "is_new": false
-  },
-  {
     "id": "92c90f7eedb6cf24",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Pengumuman: Token Delisting PNUT",
     "ditemukan": "2026-12-16T11:32:18.256847+00:00",
-    "deadline": "2026-12-23T00:00:00",
+    "deadline": "2026-12-16T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-token-delisting-pnut",
@@ -742,5 +718,29 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/pengumuman-token-delisting-vic",
     "is_new": false
+  },
+  {
+    "id": "19a7f873e0543eab",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Pintu Futures Listing Aset Tokenized Baru: Anthropic (ANTXUSDT-PERP)",
+    "ditemukan": "2026-12-23T14:32:18.385854+00:00",
+    "deadline": "2026-11-27T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pintu-futures-listing-aset-tokenized-baru-20-november-2026",
+    "is_new": true
+  },
+  {
+    "id": "592c7167f7ce4c9f",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Winner Announcement Pintu Odyssey Chapter I!",
+    "ditemukan": "2026-12-23T14:32:18.385983+00:00",
+    "deadline": "2026-11-20T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/winner-announcement-pintu-odyssey-chapter-1",
+    "is_new": true
   }
 ]
