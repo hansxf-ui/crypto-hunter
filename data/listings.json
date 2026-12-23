@@ -9,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "96b259cbd9fb8b06",
@@ -480,16 +480,16 @@
     "is_new": false
   },
   {
-    "id": "58e51e1d9ab66d08",
+    "id": "1898c7d5210daa69",
     "kategori": "listing",
     "exchange": "Indodax",
-    "judul": "Deposit & Withdrawal INDODAX Selama Natal dan Tahun Baru 2027",
-    "ditemukan": "2026-12-22T05:32:24.959789+00:00",
-    "deadline": "2026-12-22T00:00:00",
+    "judul": "INDODAX x Burger Head Bali",
+    "ditemukan": "2026-12-23T10:32:18.003302+00:00",
+    "deadline": "2026-12-23T00:00:00",
     "reward": null,
     "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/deposit-withdrawal-natal-tahun-baru-2027/",
-    "is_new": false
+    "url": "https://blog.indodax.com/id_ID/promo-burger-head-bali/",
+    "is_new": true
   },
   {
     "id": "339bde8daf8f11b6",
