@@ -624,24 +624,12 @@
     "is_new": false
   },
   {
-    "id": "b7a466702a48b3fa",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Saham dengan Dividen Terbesar: Cara Ukur & Data 2026",
-    "ditemukan": "2026-12-26T14:32:18.649974+00:00",
-    "deadline": "2026-12-26T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/saham-dengan-dividen-terbesar",
-    "is_new": true
-  },
-  {
     "id": "f6af46cef8b3ba3e",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Waspada Penipuan yang Mengatasnamakan Pintu",
     "ditemukan": "2026-12-24T13:32:24.350781+00:00",
-    "deadline": "2026-12-26T00:00:00",
+    "deadline": "2026-12-23T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/waspada-penipuan-mengatasnamakan-pintu",
@@ -742,5 +730,17 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/panduan-mengisi-data-pajak-tin",
     "is_new": false
+  },
+  {
+    "id": "8953f143a9e9192a",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Pengumuman: Token Delisting VIC",
+    "ditemukan": "2026-12-26T17:32:27.624450+00:00",
+    "deadline": "2026-11-27T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pengumuman-token-delisting-vic",
+    "is_new": true
   }
 ]
