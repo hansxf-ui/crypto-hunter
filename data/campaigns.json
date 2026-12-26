@@ -1,5 +1,17 @@
 [
   {
+    "id": "b4bfa2f9f2693255",
+    "kategori": "campaign",
+    "exchange": "Pintu Promo",
+    "judul": "Saham dengan Dividen Terbesar: Cara Ukur & Data 2026",
+    "ditemukan": "2026-12-26T11:32:22.549714+00:00",
+    "deadline": null,
+    "reward": null,
+    "cara_ikut": "Kamu mencari saham dengan dividen terbesar menjelang 2027? Jawabannya bergantung pada ukuran yang dipakai: rupiah per saham, total rupiah yang dibagikan,...",
+    "url": "https://blog.pintu.co.id/id/posts/saham-dengan-dividen-terbesar",
+    "is_new": true
+  },
+  {
     "id": "b172651c6ad86cac",
     "kategori": "campaign",
     "exchange": "Pintu Promo",
@@ -225,18 +237,6 @@
     "reward": "Rp6 Juta",
     "cara_ikut": "Hi Teman Pintu, Yuk ikutan giveaway 'Fill in the Blank' yang berlangsung di X. Menangkan total hadiah senilai Rp6 juta dalam...",
     "url": "https://blog.pintu.co.id/id/posts/giveaway-fill-in-the-blank-september-2026",
-    "is_new": false
-  },
-  {
-    "id": "bf8c16d824da8616",
-    "kategori": "campaign",
-    "exchange": "Pintu Promo",
-    "judul": "Siap Adu Analisa Chart NVDAx, Buktikan Analisamu & Rebut Total Hadiah Rp2 Juta!",
-    "ditemukan": "2026-11-09T08:32:25.691608+00:00",
-    "deadline": null,
-    "reward": "Rp2 Juta",
-    "cara_ikut": "Hi Teman Pintu, Chart Arena is here! Kali ini kita naik level: bukan sekadar tebak harga, tapi adu analisa kamu soal...",
-    "url": "https://blog.pintu.co.id/id/posts/adu-analisa-chart-nvdax-september-2026",
     "is_new": false
   }
 ]
