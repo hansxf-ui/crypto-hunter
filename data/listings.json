@@ -480,6 +480,18 @@
     "is_new": false
   },
   {
+    "id": "bf573e8b687a1be4",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Migrasi Jaringan JOE (Arbitrum ke AVAX C-Chain)",
+    "ditemukan": "2026-12-30T09:32:14.547998+00:00",
+    "deadline": "2026-12-30T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/migrasi-jaringan-joe-arbitrum-ke-avax-c-chain/",
+    "is_new": true
+  },
+  {
     "id": "58e51e1d9ab66d08",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -585,18 +597,6 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/update-migrasi-jaringan-vexanium-vex-mainnet-ke-erc20/",
-    "is_new": false
-  },
-  {
-    "id": "b174e7856e949322",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "EdgeX (EDGE) & PYLOS (PS) Listing di INDODAX",
-    "ditemukan": "2026-12-28T01:32:18.143093+00:00",
-    "deadline": "2026-12-15T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/listing-16-desember-2026/",
     "is_new": false
   },
   {
