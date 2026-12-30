@@ -129,7 +129,7 @@
     "reward": "Rp50.000",
     "cara_ikut": "Teman Pintu, baru gabung di Pintu? Selama November 2026, transaksi beli pertamamu minimal Rp100.000 bisa dapat bonus Rp50.000 dalam bentuk saham...",
     "url": "https://blog.pintu.co.id/id/posts/first-trade-bonus-saham-apple-aaplx-november-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f4d2c472e83fd848",
@@ -141,7 +141,7 @@
     "reward": null,
     "cara_ikut": "Selama 9 sampai 30 November 2026, setiap trading Futures kamu bisa jadi kesempatan main BTC Price Game. Buka posisi long atau...",
     "url": "https://blog.pintu.co.id/id/posts/futures-trade-bonus-btc-price-game-credits-november-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "bc996dcdba0b83cf",
@@ -153,7 +153,7 @@
     "reward": "Rp150.000",
     "cara_ikut": "Belum pernah trading di Pintu Futures? Selama November 2026, kamu bisa dapat bonus Rp150.000 untuk trading pertama kamu di Pintu Futures...",
     "url": "https://blog.pintu.co.id/id/posts/trading-futures-lite-bonus-november-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "8dcf219a29e31b05",
@@ -165,7 +165,7 @@
     "reward": null,
     "cara_ikut": "Nobu Bank x Pintu · 9 Sep 2026 - 8 Mar 2027 Deposit via Nobu-VA,Collect Points & WIN! Hi Teman Pintu,...",
     "url": "https://blog.pintu.co.id/id/posts/nobu-va-collect-points-win-pintu",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "29256e0f504e1c5f",
@@ -177,7 +177,7 @@
     "reward": "Rp2 Juta",
     "cara_ikut": "Hi Teman Pintu, Yuk ikutan giveaway yang berlangsung di X. Menangkan total hadiah senilai Rp2 juta dalam bentuk tokenized stock! Cek...",
     "url": "https://blog.pintu.co.id/id/posts/explain-futures-lite-giveaway-x-oktober-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "2b5c404be3fb06ab",
@@ -189,7 +189,7 @@
     "reward": "Rp150.000",
     "cara_ikut": "Promo 1 - 31 Oktober 2026Trading Futures Lite pertama, bonus hingga Rp150.000! Buka posisi long atau short pertamamu minimal US$50 di...",
     "url": "https://blog.pintu.co.id/id/posts/trading-futures-lite-bonus-october-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e7b027ae58cb893b",
@@ -201,7 +201,7 @@
     "reward": "Rp70.000",
     "cara_ikut": "Periode Promo 1 - 31 Oktober 2026WELCOME BONUS! Trading pertama di Pintu, berkesempatan dapat bonus Emas (PAXG) & US Stocks hingga...",
     "url": "https://blog.pintu.co.id/id/posts/first-trade-bonus-emas-xstocks-october-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "7c0388041cfe9b54",
@@ -213,7 +213,7 @@
     "reward": "Rp50 Juta",
     "cara_ikut": "HIGH SCORE Pintu Futures Trading Competition Kejar volume trading Futures tertinggi dan menangkan hadiahnya. Total hadiahRp50 juta Periode trading2 Nov –...",
     "url": "https://blog.pintu.co.id/id/posts/futures-trading-competition-end-year-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "8a5dbf1d798efb53",
@@ -225,7 +225,7 @@
     "reward": "Rp2 Juta",
     "cara_ikut": "Hi Teman Pintu, Chart Arena is here! Kali ini kita naik level: bukan sekadar tebak harga, tapi adu analisa kamu soal...",
     "url": "https://blog.pintu.co.id/id/posts/adu-analisa-chart-amd-september-2026",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "c7d78835284b03b4",
@@ -237,6 +237,6 @@
     "reward": "Rp6 Juta",
     "cara_ikut": "Hi Teman Pintu, Yuk ikutan giveaway 'Fill in the Blank' yang berlangsung di X. Menangkan total hadiah senilai Rp6 juta dalam...",
     "url": "https://blog.pintu.co.id/id/posts/giveaway-fill-in-the-blank-september-2026",
-    "is_new": true
+    "is_new": false
   }
 ]
