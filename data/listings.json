@@ -1,245 +1,5 @@
 [
   {
-    "id": "0250525f17cc845e",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
-    "ditemukan": "2026-12-31T08:32:18.545411+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-    "is_new": false
-  },
-  {
-    "id": "96b259cbd9fb8b06",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
-    "ditemukan": "2026-12-31T08:32:18.545474+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-    "is_new": false
-  },
-  {
-    "id": "faa599f4d313355c",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
-    "ditemukan": "2026-12-31T08:32:18.545497+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-    "is_new": false
-  },
-  {
-    "id": "263c9e18699df9d5",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
-    "ditemukan": "2026-12-31T08:32:18.545509+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-    "is_new": false
-  },
-  {
-    "id": "b2a0c5778d2ba7dc",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
-    "ditemukan": "2026-12-31T08:32:18.545519+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-    "is_new": false
-  },
-  {
-    "id": "6a2cc3a943ef70da",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
-    "ditemukan": "2026-12-31T08:32:18.545529+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-    "is_new": false
-  },
-  {
-    "id": "3ca9ed1c14feb4f9",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
-    "ditemukan": "2026-12-31T08:32:18.545540+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-    "is_new": false
-  },
-  {
-    "id": "ffe37574415a7ce0",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
-    "ditemukan": "2026-12-31T08:32:18.545549+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-    "is_new": false
-  },
-  {
-    "id": "17da85c66a177e34",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
-    "ditemukan": "2026-12-31T08:32:18.545557+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-    "is_new": false
-  },
-  {
-    "id": "379204caa344fd3f",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Resume Listing of Predict (PREDICT)",
-    "ditemukan": "2026-12-31T08:32:18.545566+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-    "is_new": false
-  },
-  {
-    "id": "28984d3ec5c70ae0",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
-    "ditemukan": "2026-12-31T08:32:18.545589+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/b267fc0660104973be898182153a9b5d",
-    "is_new": false
-  },
-  {
-    "id": "cd99478bb0972c5d",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
-    "ditemukan": "2026-12-31T08:32:18.545597+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/f06c83e4cb8c49b49920120335584004",
-    "is_new": false
-  },
-  {
-    "id": "788eb0e17f1e3d45",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
-    "ditemukan": "2026-12-31T08:32:18.545606+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
-    "is_new": false
-  },
-  {
-    "id": "a935e3a1132e5238",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
-    "ditemukan": "2026-12-31T08:32:18.545615+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8",
-    "is_new": false
-  },
-  {
-    "id": "c43d105ce7bd268d",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
-    "ditemukan": "2026-12-31T08:32:18.545623+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
-    "is_new": false
-  },
-  {
-    "id": "9ee238a85019e3d5",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
-    "ditemukan": "2026-12-31T08:32:18.545631+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/2751a27fb79f41968a3273d535b6158c",
-    "is_new": false
-  },
-  {
-    "id": "7bfde2ce01c3bf9e",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
-    "ditemukan": "2026-12-31T08:32:18.545640+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/3a0a137ca77d4871a5be98734ae76653",
-    "is_new": false
-  },
-  {
-    "id": "d1ee8c3657f2ad81",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will List Monad (MON) with Seed Tag Applied",
-    "ditemukan": "2026-12-31T08:32:18.545648+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
-    "is_new": false
-  },
-  {
-    "id": "200364c3318f6946",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
-    "ditemukan": "2026-12-31T08:32:18.545655+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/6656520f1f3444b1a29716254ea2c41d",
-    "is_new": false
-  },
-  {
-    "id": "d1bd5b2e30393a5e",
-    "kategori": "listing",
-    "exchange": "Binance",
-    "judul": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
-    "ditemukan": "2026-12-31T08:32:18.545665+00:00",
-    "deadline": null,
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://www.binance.com/en/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
-    "is_new": false
-  },
-  {
     "id": "a9eeb152b49241b5",
     "kategori": "listing",
     "exchange": "OKX",
@@ -249,7 +9,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-support-ctc-crypto-migration",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "6e79b3dcd8d3f30e",
@@ -261,7 +21,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5a0c4ea24a33db49",
@@ -273,7 +33,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5e8dbce923f840f1",
@@ -285,7 +45,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-grvt-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "073e7b5988ab725a",
@@ -297,7 +57,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-aeon-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "20db8f849b6da73e",
@@ -309,7 +69,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-cards-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f508e083ced0dbb9",
@@ -321,7 +81,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "a79111c29d7e4706",
@@ -333,7 +93,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "97e6117fe98821fe",
@@ -345,7 +105,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-re-re-for-spot-trading-and-convert-pre-market-futures-to-standard-perpetual-futures",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "77170a1b38a2e804",
@@ -357,7 +117,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-completed-ton-token-migration",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f11df91dcbb359c3",
@@ -369,7 +129,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-gram-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "1392d0485372c049",
@@ -381,7 +141,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-irys-usdt-irys-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "7df4783b0c9e6d15",
@@ -393,7 +153,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-irys-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "b82c1a33b5b6f896",
@@ -405,7 +165,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "157ea5aad51b7924",
@@ -417,7 +177,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-ai-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "823702317ac7f220",
@@ -429,7 +189,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-pros-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "754f30f49adf526a",
@@ -441,7 +201,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-pros-usdt-pharos-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ba0080a7b2b1da0f",
@@ -453,7 +213,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-pi-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "15dd532b5d9841f7",
@@ -465,7 +225,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-to-list-edge-edgex-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ff99571c353e8e2e",
@@ -477,7 +237,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://www.okx.com/en-us/help/okx-will-launch-edge-usd-for-spot-trading",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "b9849be1384a02a3",
