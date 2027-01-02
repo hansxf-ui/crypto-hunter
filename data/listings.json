@@ -480,6 +480,30 @@
     "is_new": false
   },
   {
+    "id": "8b38d3a0f196d2fd",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Beli Kripto di Awal Tahun, Bonus Cashback Bitcoin senilai Rp500.000!",
+    "ditemukan": "2027-01-02T13:32:11.827322+00:00",
+    "deadline": "2027-01-02T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-cuan-awal-tahun-jan2027/",
+    "is_new": true
+  },
+  {
+    "id": "3ad37e557d386f68",
+    "kategori": "listing",
+    "exchange": "Indodax",
+    "judul": "Mulai Investasi Kripto & Dapatkan Cashback BTC Rp150.000!",
+    "ditemukan": "2027-01-02T13:32:11.831811+00:00",
+    "deadline": "2027-01-02T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://blog.indodax.com/id_ID/promo-new-user-jan2027/",
+    "is_new": true
+  },
+  {
     "id": "d3e1ab5c3bd2ea9f",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -576,30 +600,6 @@
     "is_new": false
   },
   {
-    "id": "a5082efea035a4cb",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Diskon 20% di Dogville Bali untuk Pengguna INDODAX Terverifikasi",
-    "ditemukan": "2026-12-31T07:32:23.996076+00:00",
-    "deadline": "2026-12-18T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-dogville/",
-    "is_new": false
-  },
-  {
-    "id": "96fd6ab78744cf8c",
-    "kategori": "listing",
-    "exchange": "Indodax",
-    "judul": "Tukarkan DAX Point Sekarang dengan UNEED Wireless CompactBox WN10",
-    "ditemukan": "2026-12-31T07:32:23.996364+00:00",
-    "deadline": "2026-12-18T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://blog.indodax.com/id_ID/promo-undeed1/",
-    "is_new": false
-  },
-  {
     "id": "8b2f3eb199fa8da7",
     "kategori": "listing",
     "exchange": "Indodax",
@@ -624,24 +624,12 @@
     "is_new": false
   },
   {
-    "id": "9acbbe5618662526",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Pintu Listing Aset Tokenized Baru, 31 Desember 2026",
-    "ditemukan": "2027-01-02T12:32:17.544944+00:00",
-    "deadline": "2026-12-31T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-31-desember-2026",
-    "is_new": true
-  },
-  {
     "id": "79905a63b814871b",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Cara Mencairkan USDT Avalanche ke Rupiah melalui Pintu",
     "ditemukan": "2026-12-31T10:32:24.863584+00:00",
-    "deadline": "2026-12-31T00:00:00",
+    "deadline": "2026-12-30T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/cara-mencairkan-usdt-avalanche-ke-rupiah",
@@ -742,5 +730,17 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/cara-kirim-usdt-ke-pintu",
     "is_new": false
+  },
+  {
+    "id": "904719332b86d3ea",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Cara Mencairkan USDT ke Rupiah melalui Pintu",
+    "ditemukan": "2027-01-02T13:32:13.134382+00:00",
+    "deadline": "2026-12-30T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/cara-mencairkan-usdt-ke-rupiah",
+    "is_new": true
   }
 ]
