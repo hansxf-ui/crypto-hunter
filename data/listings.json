@@ -489,7 +489,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-cuan-awal-tahun-jan2027/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3ad37e557d386f68",
@@ -501,7 +501,7 @@
     "reward": null,
     "cara_ikut": null,
     "url": "https://blog.indodax.com/id_ID/promo-new-user-jan2027/",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d3e1ab5c3bd2ea9f",
@@ -624,12 +624,24 @@
     "is_new": false
   },
   {
+    "id": "9acbbe5618662526",
+    "kategori": "listing",
+    "exchange": "Pintu",
+    "judul": "Pintu Listing Aset Tokenized Baru, 31 Desember 2026",
+    "ditemukan": "2027-01-02T15:32:17.198436+00:00",
+    "deadline": "2026-12-31T00:00:00",
+    "reward": null,
+    "cara_ikut": null,
+    "url": "https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-31-desember-2026",
+    "is_new": true
+  },
+  {
     "id": "79905a63b814871b",
     "kategori": "listing",
     "exchange": "Pintu",
     "judul": "Cara Mencairkan USDT Avalanche ke Rupiah melalui Pintu",
     "ditemukan": "2026-12-31T10:32:24.863584+00:00",
-    "deadline": "2026-12-30T00:00:00",
+    "deadline": "2026-12-31T00:00:00",
     "reward": null,
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/cara-mencairkan-usdt-avalanche-ke-rupiah",
@@ -730,17 +742,5 @@
     "cara_ikut": null,
     "url": "https://pintu.co.id/blog/cara-kirim-usdt-ke-pintu",
     "is_new": false
-  },
-  {
-    "id": "904719332b86d3ea",
-    "kategori": "listing",
-    "exchange": "Pintu",
-    "judul": "Cara Mencairkan USDT ke Rupiah melalui Pintu",
-    "ditemukan": "2027-01-02T13:32:13.134382+00:00",
-    "deadline": "2026-12-30T00:00:00",
-    "reward": null,
-    "cara_ikut": null,
-    "url": "https://pintu.co.id/blog/cara-mencairkan-usdt-ke-rupiah",
-    "is_new": true
   }
 ]
